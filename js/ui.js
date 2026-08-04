@@ -32,9 +32,9 @@ export const nos = {
   chipsTotalSets: el('chipsTotalSets'),
   chipsSetPoints: el('chipsSetPoints'),
   chipsTiePoints: el('chipsTiePoints'),
+  configRestaurar: el('configRestaurar'),
   btnReset: el('btnReset'),
   btnInverter: el('btnInverter'),
-  btnTelaCheia: el('btnTelaCheia'),
   btnConfig: el('btnConfig')
 };
 
@@ -62,5 +62,4 @@ export function render(s) {
 
   nos.config.hidden = !s.settingsOpen;
   nos.btnReset.classList.toggle('acao--armado', !!s.resetArm);
-  nos.btnTelaCheia.classList.toggle('acao--ativo', !!s.isFull);
 }

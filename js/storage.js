@@ -6,7 +6,7 @@ const CHAVE = 'placar-volei-estado';
 const VERSAO = 1;
 
 // Campos efêmeros: nunca são salvos nem restaurados.
-const EFEMEROS = ['resetArm', 'settingsOpen', 'isFull'];
+const EFEMEROS = ['resetArm', 'settingsOpen'];
 
 const PERSISTIDOS = Object.keys(estadoInicial).filter((k) => !EFEMEROS.includes(k));
 

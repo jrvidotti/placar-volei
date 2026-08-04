@@ -17,8 +17,8 @@ App: https://jrvidotti.github.io/placar-volei/
 | Próximo set | tocar na tela de "FIM DO SET" |
 | Zerar partida | tocar duas vezes no botão ↺ (fica vermelho por 3 s) |
 | Inverter lados | botão ⇄ |
-| Tela cheia | botão ⛶ |
 | Configurar | botão de controles (nomes, sets, pontos, tie break) |
+| Restaurar padrões | botão "RESTAURAR PADRÕES" na configuração (volta nomes e regras; não mexe no placar) |
 
 O set termina quando uma equipe atinge o alvo com 2 pontos de vantagem. O último set de uma
 partida com mais de um set usa a pontuação de tie break.
@@ -47,7 +47,6 @@ js/storage.js            persistência em localStorage
 js/ui.js                 render(state) → DOM
 js/gestures.js           gesto de toque/arrasto
 js/settings.js           overlay de configuração
-js/fullscreen.js         tela cheia
 js/pwa.js                service worker + banner de instalação
 js/main.js               wiring
 sw.js                    cache offline-first

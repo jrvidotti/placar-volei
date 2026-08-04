@@ -1,5 +1,5 @@
 // Service worker offline-first. Ao publicar uma nova versão, incremente CACHE.
-const CACHE = 'placar-volei-v1';
+const CACHE = 'placar-volei-v2';
 
 const ASSETS = [
   './',
@@ -17,7 +17,6 @@ const ASSETS = [
   './js/ui.js',
   './js/gestures.js',
   './js/settings.js',
-  './js/fullscreen.js',
   './js/pwa.js',
   './fonts/barlow-condensed-600-latin.woff2',
   './fonts/barlow-condensed-600-latin-ext.woff2',

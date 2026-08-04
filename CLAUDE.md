@@ -22,9 +22,9 @@ JS vanilla com módulos ES, carregados por `<script type="module" src="js/main.j
   `assinar`; notifica via `requestAnimationFrame`).
 - `js/ui.js` — `nos` (cache dos elementos por id) e `render(estado)`, que escreve direto no DOM.
 - `js/storage.js` — persistência em `localStorage['placar-volei-estado']` (`{v:1, ...}`), sem os
-  campos efêmeros (`resetArm`, `settingsOpen`, `isFull`); ao carregar, `running` volta `false`.
-- `js/gestures.js`, `js/settings.js`, `js/fullscreen.js`, `js/pwa.js` — gesto de toque, overlay de
-  configuração, tela cheia e (registro do SW + banner de instalação, incl. iOS).
+  campos efêmeros (`resetArm`, `settingsOpen`); ao carregar, `running` volta `false`.
+- `js/gestures.js`, `js/settings.js`, `js/pwa.js` — gesto de toque, overlay de configuração e
+  registro do SW + banner de instalação (incl. iOS).
 - `js/main.js` — wiring: liga eventos, mantém o timer de 1s (relógio + salvar) e assina o render.
 - `sw.js` — cache-first offline; a lista `ASSETS` precisa ser atualizada ao criar/renomear arquivos.
 

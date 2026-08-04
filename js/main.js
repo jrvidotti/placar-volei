@@ -12,7 +12,6 @@ import { carregar, salvar } from './storage.js';
 import { nos, render } from './ui.js';
 import { ligarSwipe } from './gestures.js';
 import { ligarConfig } from './settings.js';
-import { ligarTelaCheia } from './fullscreen.js';
 import { registrarServiceWorker, ligarBannerInstalar } from './pwa.js';
 
 const store = criarStore(carregar());
@@ -43,7 +42,6 @@ nos.btnReset.addEventListener('click', () => {
   timerReset = setTimeout(() => store.setState({ resetArm: 0 }), 3000);
 });
 
-ligarTelaCheia(nos.btnTelaCheia, store);
 ligarConfig(store);
 store.assinar(render);
 

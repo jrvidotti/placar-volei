@@ -10,15 +10,14 @@ export const estadoInicial = {
   running: false,
   setOver: false,
   winner: null,
-  nomeA: 'CASA',
-  nomeB: 'VISITANTE',
-  totalSets: 5,
-  setPoints: 25,
+  nomeA: 'TIME A',
+  nomeB: 'TIME B',
+  totalSets: 3,
+  setPoints: 21,
   tiePoints: 15,
   // efêmeros (não persistidos)
   resetArm: 0,
-  settingsOpen: false,
-  isFull: false
+  settingsOpen: false
 };
 
 /** Número do set em disputa (1-based). */
@@ -98,6 +97,12 @@ export function zerarPartida() {
     winner: null,
     resetArm: 0
   };
+}
+
+/** Patch ao restaurar nomes e regras padrão (não mexe no placar em andamento). */
+export function restaurarPadroes() {
+  const { nomeA, nomeB, totalSets, setPoints, tiePoints } = estadoInicial;
+  return { nomeA, nomeB, totalSets, setPoints, tiePoints };
 }
 
 /** Segundos → MM:SS */

@@ -1,6 +1,7 @@
 // Overlay de configuração: nomes das equipes e regras da partida.
 
 import { nos } from './ui.js';
+import { restaurarPadroes } from './state.js';
 
 const OPCOES = [
   { container: 'chipsTotalSets', chave: 'totalSets', valores: [1, 3, 5, 7] },
@@ -30,6 +31,9 @@ export function ligarConfig(store) {
     store.setState({ settingsOpen: true, running: false })
   );
   nos.configOk.addEventListener('click', () => store.setState({ settingsOpen: false }));
+
+  // Volta nomes e regras ao padrão; o placar em andamento fica como está.
+  nos.configRestaurar.addEventListener('click', () => store.setState(restaurarPadroes()));
 
   // Reflete o estado nos chips e nos inputs (sem brigar com a digitação).
   store.assinar((s) => {

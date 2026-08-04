@@ -1,10 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <rect width="512" height="512" rx="96" fill="#000000"/>
-  <rect x="24" y="24" width="464" height="464" rx="76" fill="none" stroke="#1F1F1F" stroke-width="8"/>
-  <!-- seta de saque -->
-  <path d="M150 168 L262 256 L150 344 Z" fill="#00FF5F"/>
-  <!-- placar -->
-  <rect x="300" y="176" width="26" height="160" rx="13" fill="#FFFFFF"/>
-  <rect x="356" y="176" width="26" height="160" rx="13" fill="#FFFFFF"/>
-  <circle cx="343" cy="392" r="15" fill="#00FF5F"/>
+  <rect width="512" height="512" fill="#000000"/>
+  <g fill="none" stroke="#00FF5F" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <!-- barra de suporte -->
+    <path d="M58 150 H454"/>
+    <!-- corpo do placar, com as duas placas -->
+    <rect x="58" y="166" width="396" height="286" rx="12"/>
+    <path d="M256 166 V452"/>
+    <!-- presilhas -->
+    <rect x="108" y="122" width="30" height="58" rx="15" fill="#000000"/>
+    <rect x="188" y="122" width="30" height="58" rx="15" fill="#000000"/>
+    <rect x="294" y="122" width="30" height="58" rx="15" fill="#000000"/>
+    <rect x="374" y="122" width="30" height="58" rx="15" fill="#000000"/>
+  </g>
+  <!-- dígitos -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M130 262 L162 236 V382"/>
+    <rect x="309" y="236" width="90" height="146" rx="45"/>
+  </g>
 </svg>
