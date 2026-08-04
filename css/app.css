@@ -48,6 +48,24 @@
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
+/* Gemunu Libre — usada só nos números (placar, sets, relógio) */
+@font-face {
+  font-family: 'Gemunu Libre';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(../fonts/gemunu-libre-800-latin.woff2) format('woff2');
+}
+
+/* Números do placar: mesma família em todo lugar que mostra número */
+.pontos,
+.sets,
+.relogio__tempo,
+.overlay__placar {
+  font-family: 'Gemunu Libre', 'Barlow Condensed', Arial, sans-serif;
+  font-weight: 800;
+}
+
 html, body { margin: 0; padding: 0; background: #000; height: 100%; overscroll-behavior: none; }
 body {
   -webkit-user-select: none;
