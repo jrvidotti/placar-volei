@@ -52,9 +52,9 @@
 @font-face {
   font-family: 'Gemunu Libre';
   font-style: normal;
-  font-weight: 800;
+  font-weight: 700;
   font-display: swap;
-  src: url(../fonts/gemunu-libre-800-latin.woff2) format('woff2');
+  src: url(../fonts/gemunu-libre-700-latin.woff2) format('woff2');
 }
 
 /* Números do placar: mesma família em todo lugar que mostra número */
@@ -63,7 +63,7 @@
 .relogio__tempo,
 .overlay__placar {
   font-family: 'Gemunu Libre', 'Barlow Condensed', Arial, sans-serif;
-  font-weight: 800;
+  font-weight: 700;
 }
 
 html, body { margin: 0; padding: 0; background: #000; height: 100%; overscroll-behavior: none; }
@@ -92,7 +92,7 @@ body {
 .lado--b { grid-template-columns: 1fr 14vh; padding-left: 13vh; }
 .pontos {
   font-size: min(80vh, 50vw);
-  font-weight: 800;
+  font-weight: 700;
   line-height: 0.8;
   font-variant-numeric: tabular-nums;
   text-align: center;
@@ -140,7 +140,7 @@ body {
   min-width: 11vh;
   padding: 0 1vh;
   font-size: 18vh;
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1;
   color: #00FF5F;
 }
@@ -156,7 +156,7 @@ body {
 .relogio__label { font-size: 2.6vh; font-weight: 700; letter-spacing: 0.24em; color: #767676; }
 .relogio__tempo {
   font-size: 10vh;
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.05;
   font-variant-numeric: tabular-nums;
   color: #6E6E6E;
@@ -181,7 +181,7 @@ body {
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
-.overlay__placar { font-size: 8vh; font-weight: 800; font-variant-numeric: tabular-nums; }
+.overlay__placar { font-size: 8vh; font-weight: 700; font-variant-numeric: tabular-nums; }
 .overlay__dica {
   margin-top: 2vh;
   font-size: 3vh;
