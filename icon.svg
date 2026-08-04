@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#000000"/>
+  <rect x="24" y="24" width="464" height="464" rx="76" fill="none" stroke="#1F1F1F" stroke-width="8"/>
+  <!-- seta de saque -->
+  <path d="M150 168 L262 256 L150 344 Z" fill="#00FF5F"/>
+  <!-- placar -->
+  <rect x="300" y="176" width="26" height="160" rx="13" fill="#FFFFFF"/>
+  <rect x="356" y="176" width="26" height="160" rx="13" fill="#FFFFFF"/>
+  <circle cx="343" cy="392" r="15" fill="#00FF5F"/>
+</svg>
