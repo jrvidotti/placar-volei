@@ -12,9 +12,53 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Placar">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/oswald-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/oswald-500.woff2" as="font" type="font/woff2" crossorigin>
+<!-- tela de abertura do app instalado no iPhone/iPad: as cores do placar, no lugar do clarão vazio -->
+<link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/1320x2868.png">
+<link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="/splash/2868x1320.png">
+<link rel="apple-touch-startup-image" media="(device-width:420px) and (device-height:912px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/1260x2736.png">
+<link rel="apple-touch-startup-image" media="(device-width:420px) and (device-height:912px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="/splash/2736x1260.png">
+<link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/1206x2622.png">
+<link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="/splash/2622x1206.png">
+<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/1290x2796.png">
+<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="/splash/2796x1290.png">
+<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/1179x2556.png">
+<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="/splash/2556x1179.png">
+<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/1284x2778.png">
+<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="/splash/2778x1284.png">
+<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/1170x2532.png">
+<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="/splash/2532x1170.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/1125x2436.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="/splash/2436x1125.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/1242x2688.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="/splash/2688x1242.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/828x1792.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="/splash/1792x828.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="/splash/1242x2208.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="/splash/2208x1242.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/750x1334.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="/splash/1334x750.png">
+<link rel="apple-touch-startup-image" media="(device-width:320px) and (device-height:568px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/640x1136.png">
+<link rel="apple-touch-startup-image" media="(device-width:320px) and (device-height:568px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="/splash/1136x640.png">
+<link rel="apple-touch-startup-image" media="(device-width:1032px) and (device-height:1376px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/2064x2752.png">
+<link rel="apple-touch-startup-image" media="(device-width:1032px) and (device-height:1376px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="/splash/2752x2064.png">
+<link rel="apple-touch-startup-image" media="(device-width:1024px) and (device-height:1366px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/2048x2732.png">
+<link rel="apple-touch-startup-image" media="(device-width:1024px) and (device-height:1366px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="/splash/2732x2048.png">
+<link rel="apple-touch-startup-image" media="(device-width:834px) and (device-height:1210px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/1668x2420.png">
+<link rel="apple-touch-startup-image" media="(device-width:834px) and (device-height:1210px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="/splash/2420x1668.png">
+<link rel="apple-touch-startup-image" media="(device-width:834px) and (device-height:1194px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/1668x2388.png">
+<link rel="apple-touch-startup-image" media="(device-width:834px) and (device-height:1194px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="/splash/2388x1668.png">
+<link rel="apple-touch-startup-image" media="(device-width:820px) and (device-height:1180px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/1640x2360.png">
+<link rel="apple-touch-startup-image" media="(device-width:820px) and (device-height:1180px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="/splash/2360x1640.png">
+<link rel="apple-touch-startup-image" media="(device-width:834px) and (device-height:1112px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/1668x2224.png">
+<link rel="apple-touch-startup-image" media="(device-width:834px) and (device-height:1112px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="/splash/2224x1668.png">
+<link rel="apple-touch-startup-image" media="(device-width:810px) and (device-height:1080px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/1620x2160.png">
+<link rel="apple-touch-startup-image" media="(device-width:810px) and (device-height:1080px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="/splash/2160x1620.png">
+<link rel="apple-touch-startup-image" media="(device-width:768px) and (device-height:1024px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/1536x2048.png">
+<link rel="apple-touch-startup-image" media="(device-width:768px) and (device-height:1024px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="/splash/2048x1536.png">
+<link rel="apple-touch-startup-image" media="(device-width:744px) and (device-height:1133px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="/splash/1488x2266.png">
+<link rel="apple-touch-startup-image" media="(device-width:744px) and (device-height:1133px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="/splash/2266x1488.png">
 <style>
 /*
 VOICE: placar de ginásio, direto, sem enfeite
@@ -26,16 +70,27 @@ ORIENTAÇÃO: sempre deitado. Instalado no Android, o manifest trava em paisagem
 (iPhone, navegador comum), o palco gira 90° quando o celular fica em pé. As variáveis --sl/--sr/--st/--sb
 são as margens seguras já no referencial do palco, e o JS gira os gestos do mesmo jeito.
 */
+/* Oswald só com os caracteres latinos, servida daqui e guardada pelo service worker: sem rede, sem troca de fonte */
+@font-face{font-family:Oswald;font-weight:500;font-display:swap;src:url(/fonts/oswald-500.woff2) format("woff2")}
+@font-face{font-family:Oswald;font-weight:700;font-display:swap;src:url(/fonts/oswald-700.woff2) format("woff2")}
 :root{color-scheme:light dark;--a:#1446a0;--b:#ffc72c;--inkA:#fff;--inkB:#1b1300}
 *{box-sizing:border-box;min-width:0;margin:0}
 html,body{height:100%;overflow:hidden;overscroll-behavior:none}
-body{background:#000;font-family:Oswald,"Arial Narrow",Arial,sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
-.stage{position:fixed;inset:0;container-type:size;overflow:hidden;
+/* fundo da página já nas cores das metades: se o iOS deixar uma faixa fora do palco, ela continua a quadra em vez de ficar preta */
+html{background:linear-gradient(to right,var(--a) 50%,var(--b) 50%)}
+@media (orientation:portrait) and (pointer:coarse){html{background:linear-gradient(var(--a) 50%,var(--b) 50%) no-repeat,var(--b)}}
+body{font-family:Oswald,"Arial Narrow",Arial,sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+/* --W/--H: largura e altura da tela. Por padrão a janela (100dvw/100dvh); no app instalado no iPhone o JS
+   põe as medidas da tela, porque lá a janela pode vir mais curta que a tela e sobrar uma faixa embaixo */
+.stage{position:fixed;top:0;left:0;width:var(--W,100dvw);height:var(--H,100dvh);container-type:size;overflow:hidden;
   --sl:env(safe-area-inset-left);--sr:env(safe-area-inset-right);--st:env(safe-area-inset-top);--sb:env(safe-area-inset-bottom)}
 @media (orientation:portrait) and (pointer:coarse){
-  .stage{inset:auto;top:50%;left:50%;width:100dvh;height:100dvw;transform:translate(-50%,-50%) rotate(90deg);
+  .stage{top:calc(var(--H,100dvh) / 2);left:calc(var(--W,100dvw) / 2);width:var(--H,100dvh);height:var(--W,100dvw);transform:translate(-50%,-50%) rotate(90deg);
     --sl:env(safe-area-inset-top);--sr:env(safe-area-inset-bottom);--st:env(safe-area-inset-right);--sb:env(safe-area-inset-left)}
 }
+.debug{position:fixed;z-index:9;top:calc(8px + env(safe-area-inset-top));left:calc(8px + env(safe-area-inset-left));max-width:calc(100% - 16px);
+  padding:10px 12px;border-radius:10px;background:#000c;color:#fff;font:12px/1.45 ui-monospace,Menlo,monospace;white-space:pre;pointer-events:none}
+.probe{position:fixed;top:0;left:0;width:0;visibility:hidden;pointer-events:none}
 .board{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}
 .side{position:relative;display:grid;place-items:center;touch-action:none;cursor:ns-resize;overflow:hidden;
   padding:var(--st) 0 var(--sb)}
@@ -106,6 +161,20 @@ body{background:#000;font-family:Oswald,"Arial Narrow",Arial,sans-serif;-webkit-
   if (score[0] || score[1]) hideHints();
   let aoPontuar = () => {};
 
+  // vibração: Android tem navigator.vibrate; o Safari não, mas desde o iOS 18 o iPhone dá um toque leve
+  // quando um <input type="checkbox" switch> muda, e isso vale também para um clique feito pelo código
+  const tremer = () => {
+    try {
+      const l = document.createElement('label'), c = document.createElement('input');
+      c.type = 'checkbox'; c.setAttribute('switch', ''); l.setAttribute('aria-hidden', 'true'); l.style.display = 'none';
+      l.append(c); document.head.append(l); l.click(); l.remove();
+    } catch (e) {}
+  };
+  const vibrar = forte => {
+    try { if (navigator.vibrate) { navigator.vibrate(forte ? 25 : [15, 40, 15]); return; } } catch (e) {}
+    tremer(); if (!forte) setTimeout(tremer, 110); // tirar ponto: dois toques
+  };
+
   const change = (i, d) => {
     const v = Math.max(0, score[i] + d);
     if (v === score[i]) return;
@@ -114,7 +183,7 @@ body{background:#000;font-family:Oswald,"Arial Narrow",Arial,sans-serif;-webkit-
     n.classList.remove('up', 'down'); void n.offsetWidth; n.classList.add(cls);
     setTimeout(() => n.classList.remove(cls), 180);
     if (d > 0) { const f = flashes[i]; f.classList.add('on'); requestAnimationFrame(() => requestAnimationFrame(() => f.classList.remove('on'))); }
-    try { navigator.vibrate && navigator.vibrate(d > 0 ? 25 : [15, 40, 15]); } catch (e) {}
+    vibrar(d > 0);
   };
 
   // com o palco girado 90° (celular em pé), "para cima" no placar é "para a direita" na tela
@@ -144,16 +213,20 @@ body{background:#000;font-family:Oswald,"Arial Narrow",Arial,sans-serif;-webkit-
   });
 
   const btn = document.getElementById('reset');
-  let t = null;
+  let t = null, segurou = false, segura = null;
   btn.addEventListener('click', () => {
+    if (segurou) { segurou = false; return; } // foi o toque longo do diagnóstico
     if (!btn.classList.contains('confirm')) {
       btn.classList.add('confirm'); btn.textContent = 'Toque p/ confirmar';
       t = setTimeout(() => { btn.classList.remove('confirm'); btn.textContent = 'Reiniciar'; }, 3000);
       return;
     }
-    clearTimeout(t); score = [0, 0]; render(); save();
+    clearTimeout(t); score = [0, 0]; render(); save(); vibrar(true);
     btn.classList.remove('confirm'); btn.textContent = 'Reiniciar';
   });
+  // segurar "Reiniciar" por 2 s liga e desliga o painel de diagnóstico (no app instalado não há barra de endereço para o ?debug)
+  btn.addEventListener('pointerdown', () => { segurou = false; clearTimeout(segura); segura = setTimeout(() => { segurou = true; alternarDebug(); vibrar(true); }, 2000); });
+  ['pointerup', 'pointercancel', 'pointerleave'].forEach(ev => btn.addEventListener(ev, () => clearTimeout(segura)));
 
   // manter a tela acesa, quando o navegador permitir
   const wake = async () => { try { await navigator.wakeLock?.request('screen'); } catch (e) {} };
@@ -200,6 +273,57 @@ body{background:#000;font-family:Oswald,"Arial Narrow",Arial,sans-serif;-webkit-
     msg.innerHTML = 'Instale o placar: toque em <b>Compartilhar</b> <svg viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14V2M6 6l4-4 4 4M6 9H3v12h14V9h-3"/></svg> e depois em <b>Adicionar à Tela de Início</b>.';
     propor = true; mostrar();
   }
+
+  // iPhone com o app instalado: a janela pode vir mais curta que a tela (sobrava uma faixa preta embaixo).
+  // Aí o palco passa a usar as medidas da tela. No iPad não, porque lá a janela pode mesmo ser menor (tela dividida).
+  // screen.width/height no iOS são sempre as do celular em pé, mesmo deitado.
+  const stage = document.querySelector('.stage');
+  const iphone = /iphone|ipod/i.test(navigator.userAgent);
+  const ajustarTela = () => {
+    stage.style.removeProperty('--W'); stage.style.removeProperty('--H');
+    if (!iphone || !instalado) return;
+    const curto = Math.min(screen.width, screen.height), longo = Math.max(screen.width, screen.height);
+    const deitado = innerWidth > innerHeight;
+    const W = deitado ? longo : curto, H = deitado ? curto : longo;
+    if (innerWidth < W - 1 || innerHeight < H - 1) { stage.style.setProperty('--W', W + 'px'); stage.style.setProperty('--H', H + 'px'); }
+  };
+  ajustarTela();
+  addEventListener('resize', ajustarTela);
+  addEventListener('orientationchange', () => setTimeout(ajustarTela, 300));
+
+  // painel de diagnóstico: abrir com ?debug ou segurando "Reiniciar"; mostra as medidas que o navegador está dando
+  const DEBUG = 'placar-volei-debug';
+  let painel = null, sondas = null, relogio = null;
+  const sonda = css => { const d = document.createElement('div'); d.className = 'probe'; d.style.cssText = css; document.body.append(d); return d; };
+  const px = v => Math.round(parseFloat(v) * 10) / 10;
+  const medir = () => {
+    const r = stage.getBoundingClientRect(), vv = visualViewport, cs = getComputedStyle(sondas.ins), de = document.documentElement;
+    painel.textContent = [
+      `instalado ${instalado} · standalone ${navigator.standalone} · ${innerWidth > innerHeight ? 'deitado' : 'em pé'}`,
+      `inner       ${innerWidth} × ${innerHeight}`,
+      `visualVP    ${vv ? px(vv.width) + ' × ' + px(vv.height) + ' @ ' + px(vv.offsetTop) : '—'}`,
+      `html client ${de.clientWidth} × ${de.clientHeight}`,
+      `screen      ${screen.width} × ${screen.height} · dpr ${devicePixelRatio}`,
+      `100dvh ${px(sondas.dvh.offsetHeight)} · lvh ${px(sondas.lvh.offsetHeight)} · svh ${px(sondas.svh.offsetHeight)} · vh ${px(sondas.vh.offsetHeight)}`,
+      `safe  t ${px(cs.paddingTop)} r ${px(cs.paddingRight)} b ${px(cs.paddingBottom)} l ${px(cs.paddingLeft)}`,
+      `palco ${px(r.left)},${px(r.top)} → ${px(r.right)},${px(r.bottom)}`,
+      `--W/--H ${stage.style.getPropertyValue('--W') || 'padrão'} ${stage.style.getPropertyValue('--H')}`,
+      navigator.userAgent.replace(/^.*?\(|\).*$/g, ''),
+    ].join('\n');
+  };
+  const alternarDebug = forcar => {
+    const ligar = forcar ?? !painel;
+    try { ligar ? localStorage.setItem(DEBUG, '1') : localStorage.removeItem(DEBUG); } catch (e) {}
+    if (!ligar) { painel?.remove(); Object.values(sondas || {}).forEach(s => s.remove()); clearInterval(relogio); removeEventListener('resize', medir); painel = sondas = null; return; }
+    if (painel) return;
+    sondas = { dvh: sonda('height:100dvh'), lvh: sonda('height:100lvh'), svh: sonda('height:100svh'), vh: sonda('height:100vh'),
+      ins: sonda('padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)') };
+    painel = document.createElement('div'); painel.className = 'debug'; document.body.append(painel);
+    medir(); relogio = setInterval(medir, 1000); addEventListener('resize', medir);
+  };
+  let pedeDebug = new URLSearchParams(location.search).has('debug');
+  try { pedeDebug ||= localStorage.getItem(DEBUG) === '1'; } catch (e) {}
+  if (pedeDebug) alternarDebug(true);
 
   render();
 }
