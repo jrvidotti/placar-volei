@@ -1,67 +1,38 @@
-// Service worker offline-first. Ao publicar uma nova versão, incremente CACHE.
-const CACHE = 'placar-volei-v4';
+// Funciona offline: a página vem da rede quando der (para pegar versões novas) e do cache quando não der.
+const CACHE = 'placar-v1';
+const CORE = ['/', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/icon.svg'];
 
-const ASSETS = [
-  './',
-  './index.html',
-  './manifest.webmanifest',
-  './icon.svg',
-  './apple-touch-icon.png',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/icon-maskable-512.png',
-  './css/app.css',
-  './js/main.js',
-  './js/state.js',
-  './js/storage.js',
-  './js/ui.js',
-  './js/gestures.js',
-  './js/settings.js',
-  './js/pwa.js',
-  './fonts/gemunu-libre-700-latin.woff2',
-  './fonts/barlow-condensed-600-latin.woff2',
-  './fonts/barlow-condensed-600-latin-ext.woff2',
-  './fonts/barlow-condensed-700-latin.woff2',
-  './fonts/barlow-condensed-700-latin-ext.woff2',
-  './fonts/barlow-condensed-800-latin.woff2',
-  './fonts/barlow-condensed-800-latin-ext.woff2'
-];
-
-self.addEventListener('install', (e) => {
-  e.waitUntil(
-    caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting())
-  );
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
 });
 
-self.addEventListener('activate', (e) => {
-  e.waitUntil(
-    caches
-      .keys()
-      .then((chaves) => Promise.all(chaves.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim())
-  );
+self.addEventListener('activate', e => {
+  e.waitUntil(caches.keys()
+    .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+    .then(() => self.clients.claim()));
 });
 
-self.addEventListener('fetch', (e) => {
+self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
+  const url = new URL(req.url);
 
-  e.respondWith(
-    caches.match(req).then((hit) => {
+  // fontes do Google: cache primeiro, elas não mudam
+  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
+    e.respondWith(caches.open(CACHE).then(async c => {
+      const hit = await c.match(req);
       if (hit) return hit;
-      return fetch(req)
-        .then((res) => {
-          // Guarda o que for do próprio site para as próximas visitas.
-          if (res.ok && new URL(req.url).origin === self.location.origin) {
-            const copia = res.clone();
-            caches.open(CACHE).then((c) => c.put(req, copia));
-          }
-          return res;
-        })
-        .catch(() => {
-          if (req.mode === 'navigate') return caches.match('./index.html');
-          return Response.error();
-        });
-    })
-  );
+      const res = await fetch(req);
+      if (res.ok || res.type === 'opaque') c.put(req, res.clone());
+      return res;
+    }));
+    return;
+  }
+  if (url.origin !== location.origin) return;
+
+  // arquivos do app: rede primeiro, cache como reserva
+  e.respondWith(fetch(req).then(res => {
+    if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req.mode === 'navigate' ? '/' : req, copy)); }
+    return res;
+  }).catch(async () => (await caches.match(req)) || (req.mode === 'navigate' ? caches.match('/') : Response.error())));
 });
