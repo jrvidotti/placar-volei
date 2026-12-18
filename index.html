@@ -79,6 +79,10 @@ html,body{height:100%;overflow:hidden;overscroll-behavior:none}
 /* fundo da página já nas cores das metades: se o iOS deixar uma faixa fora do palco, ela continua a quadra em vez de ficar preta */
 html{background:linear-gradient(to right,var(--a) 50%,var(--b) 50%)}
 @media (orientation:portrait) and (pointer:coarse){html{background:linear-gradient(var(--a) 50%,var(--b) 50%) no-repeat,var(--b)}}
+/* app instalado no iPhone (iOS 26, bug 301108 do WebKit): enquanto a página for mais baixa que a tela, a janela vem
+   mais curta pela altura da barra de status. Com a página pelo menos da altura da tela, o iOS libera a tela inteira
+   (mesma correção do frappe-ui). Se não liberar, o ajustarTela no JS ainda trata a faixa que sobra como margem. */
+@media (display-mode:standalone){html{min-height:min(100lvh,calc(100% + env(safe-area-inset-top)))}}
 body{font-family:Oswald,"Arial Narrow",Arial,sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 /* --W/--H: largura e altura da tela. Por padrão a janela (100dvw/100dvh); no app instalado no iPhone o JS
    põe as medidas da tela, porque lá a janela pode vir mais curta que a tela e sobrar uma faixa embaixo */
