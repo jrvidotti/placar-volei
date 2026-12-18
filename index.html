@@ -374,6 +374,11 @@ body{font-family:Oswald,"Arial Narrow",Arial,sans-serif;-webkit-user-select:none
   };
   ajustarTela();
   addEventListener('resize', ajustarTela);
+  // com a correção de altura do iOS 26 a janela cresce até a tela logo depois de abrir, às vezes sem avisar com resize:
+  // medir de novo quando a página termina de carregar, um pouco depois e quando a área visível muda
+  addEventListener('load', () => { ajustarTela(); setTimeout(ajustarTela, 500); });
+  visualViewport?.addEventListener('resize', ajustarTela);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') ajustarTela(); });
   addEventListener('orientationchange', () => setTimeout(ajustarTela, 300));
 
   // painel de diagnóstico: abrir com ?debug ou segurando "Reiniciar"; mostra as medidas que o navegador está dando
