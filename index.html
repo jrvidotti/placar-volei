@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Placar de Vôlei</title>
 <link rel="manifest" href="/manifest.webmanifest">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" media="(orientation: portrait)" content="#1446a0">
+<meta name="theme-color" media="(orientation: landscape)" content="#000000">
 <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/icons/icon-180.png">
 <meta name="mobile-web-app-capable" content="yes">
@@ -80,6 +81,10 @@ html,body{height:100%;overflow:hidden;overscroll-behavior:none}
 /* fundo da página já nas cores das metades: se o iOS deixar uma faixa fora do palco, ela continua a quadra em vez de ficar preta */
 html{background:linear-gradient(to right,var(--a) 50%,var(--b) 50%)}
 @media (orientation:portrait) and (pointer:coarse){html{background:linear-gradient(var(--a) 50%,var(--b) 50%) no-repeat,var(--b)}}
+/* app instalado em pé: o iOS 26 tinge a faixa da barra de status com a cor de fundo da página. A cor de fundo era o
+   amarelo (o azul só vinha da imagem em degradê), e a mistura com o azul do palco dava o degradê oliva. No app a página
+   já cobre a tela toda, então o fundo pode ser o azul, que é o que fica no topo com o celular em pé. */
+@media (orientation:portrait) and (pointer:coarse){html.app-ios{background-color:var(--a)}}
 /* app instalado no iPhone (iOS 26, bug 301108 do WebKit): enquanto a página for mais baixa que a tela, a janela vem
    mais curta pela altura da barra de status. Com a página pelo menos da altura da tela, o iOS libera a tela inteira
    (mesma correção do frappe-ui). O manifest pede fullscreen, então a regra vale nos dois modos, e também pela classe
@@ -136,10 +141,15 @@ body{font-family:Oswald,"Arial Narrow",Arial,sans-serif;-webkit-user-select:none
 .install .x{width:44px;background:transparent;color:#fff;font-size:24px}
 .install button:focus-visible{outline:3px solid #ffc72c;outline-offset:2px}
 /* relógio pequeno no canto superior esquerdo, na mesma linha do Reiniciar */
-.clock{position:absolute;top:calc(10px + var(--st));left:calc(16px + var(--sl));height:52px;display:flex;align-items:center;
+/* --kl/--kr: margem lateral dos cantos de cima. Deitado de verdade, a Dynamic Island (ou o entalhe) fica no meio da
+   lateral, e o safe-area-inset vale para a lateral inteira (~62px); nos cantos só a curva da tela atrapalha, então
+   desconta 44px. Com o palco girado (celular em pé) a lateral do palco é o topo da tela, com a barra de status: aí não. */
+.stage{--kl:var(--sl);--kr:var(--sr)}
+@media (orientation:landscape){.stage{--kl:max(0px,calc(env(safe-area-inset-left) - 44px));--kr:max(var(--cr,0px),calc(env(safe-area-inset-right) - 44px))}}
+.clock{position:absolute;top:calc(10px + var(--st));left:calc(16px + var(--kl));height:52px;display:flex;align-items:center;
   font:500 20px/1 Oswald,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.02em;color:#fff;opacity:.8;pointer-events:none}
 /* botão de informação no canto e o painel de créditos: dentro do palco, para girar junto com ele */
-.info{position:absolute;top:calc(14px + var(--st));right:calc(14px + var(--sr));width:44px;height:44px;padding:0;
+.info{position:absolute;top:calc(14px + var(--st));right:calc(14px + var(--kr));width:44px;height:44px;padding:0;
   display:grid;place-items:center;border:0;border-radius:50%;background:#0000004d;color:#fff;cursor:pointer;touch-action:manipulation}
 .info svg{width:24px;height:24px}
 .info:focus-visible{outline:3px solid #fff;outline-offset:2px}
