@@ -3,7 +3,7 @@
 Placar para a beira da quadra: dois números gigantes, azul e amarelo, num app web que se instala na tela
 inicial e funciona sem internet.
 
-Publicado em <https://placar-volei.surge.sh>.
+Publicado em <https://placar.giro.tec.br> (Coolify, a partir do branch `main`).
 
 ## Uso
 
@@ -13,7 +13,8 @@ Publicado em <https://placar-volei.surge.sh>.
 | Tirar um ponto | deslizar para baixo na metade do time |
 | Zerar | tocar em **Reiniciar** e de novo em **Toque p/ confirmar** (dentro de 3 s) |
 | Teclado | `W`/`S` no time azul, `↑`/`↓` no amarelo |
-| Créditos | tocar no ⓘ do canto superior direito (fecha no ✕, tocando fora ou com `Esc`) |
+| Créditos e compartilhar | tocar no ⓘ do canto superior direito: mostra o endereço, o botão **Compartilhar com amigos** e o ícone do GitHub (fecha no ✕, tocando fora ou com `Esc`) |
+| Hora | fica pequena no canto superior esquerdo |
 
 O placar fica salvo no aparelho (`localStorage`): fechar o app ou ficar sem bateria não perde a contagem.
 A tela fica acesa enquanto o app está aberto, quando o navegador permite (Screen Wake Lock).
